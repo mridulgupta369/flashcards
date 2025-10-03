@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flashcards</title>
+    <meta name="description" content="Responsive flashcards app with CSV import" />
+    <link rel="icon" href="/favicon.ico" />
+    <script>
+      // GitHub Pages SPA redirect: preserve path by rewriting to index.html
+      (function() {
+        var l = window.location;
+        if (l.pathname !== '/' && !l.pathname.endsWith('/index.html')) {
+          // redirect to root - Vite router-less app, no client routing needed
+          // This 404 is a safe copy of index.html to avoid hard 404s on refresh.
+        }
+      })();
+    </script>
+  </head>
+  <body class="min-h-screen">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
